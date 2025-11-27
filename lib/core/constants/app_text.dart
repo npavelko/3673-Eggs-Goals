@@ -1,6 +1,6 @@
 class AppTexts {
-  static const appAndroidTitle = 'Android fin chicken';
-  static const appIosTitle = 'apple fin chicken';
+  static const appAndroidTitle = 'Saving Farm';
+  static const appIosTitle = 'Saving Farm';
 
   static const loading = 'LOADING...';
   static const settings = 'Settings';

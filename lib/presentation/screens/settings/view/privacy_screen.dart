@@ -1,4 +1,3 @@
-import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_inappwebview/flutter_inappwebview.dart';
@@ -26,7 +25,7 @@ class _PrivacyPolicyState extends State<PrivacyPolicy> {
 
   @override
   void initState() {
-    privacy = Platform.isAndroid ? 'https://google.com' : 'https://google.com';
+    privacy = 'https://doc-hosting.flycricket.io/saving-farm-privacy-policy/85b0d377-469e-471f-92b6-25315aae4010/privacy';
     super.initState();
   }
 

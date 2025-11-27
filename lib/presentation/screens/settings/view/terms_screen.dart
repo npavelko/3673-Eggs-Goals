@@ -1,4 +1,3 @@
-import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_inappwebview/flutter_inappwebview.dart';
@@ -26,7 +25,7 @@ class _TermsOfUseState extends State<TermsOfUse> {
 
   @override
   void initState() {
-    terms = Platform.isAndroid ? 'https://google.com' : 'https://google.com';
+    terms = 'https://doc-hosting.flycricket.io/saving-farm-terms-of-use/c07c3810-36cc-4045-a3d1-c5cee616e86c/terms';
     super.initState();
   }
 
